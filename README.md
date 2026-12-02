@@ -3,7 +3,7 @@
 Landing page didática com vídeo (Canva), formulário (Google Forms), PDF e LGPD.
 
 ## Link público do projeto
-[https://couto-10.github.io/projeto-PCBuilder/]
+https://couto-10.github.io/projeto-PCBuilder/
 
 ## Estrutura
 - index.html
